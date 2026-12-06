@@ -6,20 +6,191 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Madison Hackathons</title>
     <meta name="description" content="A free, beginner-friendly high school hackathon in Madison, WI.">
-    <link rel="icon" href="images/logo-white.png">
+
+    <!-- Social share preview-->
+    <meta property="og:title" content="Madison Hackathons">
+    <meta property="og:description" content="A beginner-friendly high school hackathon in Madison, WI. Spring 2027.">
+    <meta property="og:image" content="https://madisonhackathons.com/images/logo.png">
+    <meta property="og:url" content="https://madisonhackathons.com">
+
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
+    <!-- NAVIGATION -->
+    <header class="site-header">
+        <nav class="nav container">
+            <a href="#hero" class="nav-brand">
+                <img src="images/logo-white.png" alt="" width="32" height="36">
+                <span>Madison Hackathons</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#sponsors">Sponsors</a></li>
+            </ul>
+            <!-- TODO: replace # with google form link -->
+            <a href="#" class="btn btn-small">Get notified</a>
+        </nav>
+    </header>
+
     <main>
-        <section id="hero">
-            <img src="images/logo-white.png" alt="Madison Hackathons logo" class="hero-logo">
+        <!-- HERO -->
+        <section id="hero" class="hero">
+            <div class="hero-glow" aria-hidden="true"></div>
+            <img src="images/logo-white.png" alt="Madison Hackathons logo" class="hero-logo" width="507" height="575">
             <h1>Madison <span class="gradient-text">Hackathons</span></h1>
-            <p class="tagline">Build something real in one day: software, hardware, or both.</p>
+            <p class="tagline">One day. Your team. Build something real - software, hardware, or both.</p>
             <p class="event-info">Spring 2027 · Madison, WI</p>
-            <a href="#" class="btn">Get notified</a>
+            <div class="hero-actions">
+                <!-- TODO: replace # with your Google Form link -->
+                <a href="#" class="btn">Get notified</a>
+                <a href="#about" class="btn btn-outline">Learn more</a>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">What's a hackathon?</h2>
+                <p class="section-lead">A hackathon is an event where you team up with other students, pick an idea, and
+                    build it from scratch in a single day. At the end, every team demos what they made. No experience
+                    required</p>
+
+                <div class="cards">
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true"></div>
+                        <h3>Software</h3>
+                        <p>Websites, apps, games, bots; build anything that runs on a screen.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true"></div>
+                        <h3>Hardware</h3>
+                        <p>Sensors, circuits, robots; build something you can actual hold.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true"></div>
+                        <h3>Beginner-friendly</h3>
+                        <p>Never coded before? We'll run workshops during the hackathon!</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SCHEUDLE -->
+        <section id="schedule" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Schedule</h2>
+                <p class="section-lead">Tentative - final times will be announced closer to the event.</p>
+
+                <!-- TODO: update times once venue + scheudle is confirmed -->
+                <ol class="timeline">
+                    <li><span class="time">8 AM</span><span class="event">Check-in - team matching</span></li>
+                    <li><span class="time">8:20 AM</span><span class="event">Opening ceremony - theme reveal</span></li>
+                    <li><span class="time">8:30 AM</span><span class="event">Hacking begins</span></li>
+                    <li><span class="time">8:45 AM</span><span class="event">Workshop #1</span></li>
+                    <li><span class="time">10 AM</span><span class="event">Snacks</span></li>
+                    <li><span class="time">10:15 AM</span><span class="event">Workshop #2</span></li>
+                    <li><span class="time">11:30 AM</span><span class="event">Lunch</span></li>
+                    <li><span class="time">12 PM</span><span class="event">Workshop #3</span></li>
+                    <li><span class="time">6 PM</span><span class="event">Dinner</span></li>
+                    <li><span class="time">6:30</span><span class="event">Judging Begins</span></li>
+                    <li><span class="time">7 PM</span><span class="event">Awards - closing</span></li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="section">
+            <div class="contianer container-narrow">
+                <h2 class="section-title">FAQ</h2>
+                <div class="faq">
+                    <details>
+                        <summary>Who can attend?</summary>
+                        <p>Our first event is open to Middleton High School students. We plan to open it up to more
+                            Madison-area high schools in future years.</p>
+                    </details>
+                    <details>
+                        <summary>Do I need coding experience?</summary>
+                        <p>Nope. We'll host info sessions before the event to teach the basics, and mentors will be
+                            around all day to help.</p>
+                    </details>
+                    <details>
+                        <summary>How much does it cost?</summary>
+                        <p>Nothing. Attending is free, and food is provided.</p>
+                    </details>
+                    <details>
+                        <summary>Do I need a team?</summary>
+                        <p>Teams are up to 4 people. If you don't have one, come anyway &mdash; we'll help you find
+                            teammates at the start of the day.</p>
+                    </details>
+                    <details>
+                        <summary>What should I bring?</summary>
+                        <p>A laptop and charger, plus any hardware you want to use. Bring a water bottle and an idea if
+                            you have one.</p>
+                    </details>
+                    <details>
+                        <summary>Will there be a theme?</summary>
+                        <p>Yes! Each year has its own theme, revealed at the opening ceremony.</p>
+                    </details>
+                    <details>
+                        <summary>How do I sign up?</summary>
+                        <p>Registration isn't open yet. <a href="#">Fill out the interest form</a> and we'll email you
+                            as soon as it opens.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPONSORS -->
+        <section id="sponsors" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Sponsors</h2>
+                <p class="section-lead">
+                    Madison Hackathons is made possible by community support. Sponsorships fund food, prizes,
+                    and hardware for students.
+                </p>
+
+                <!-- Add sponsor logos here as <a><img></a> inside .sponsor-grid -->
+                <div class="sponsor-grid">
+                    <div class="sponsor-placeholder">Your logo here</div>
+                    <div class="sponsor-placeholder">Your logo here</div>
+                    <div class="sponsor-placeholder">Your logo here</div>
+                </div>
+
+                <div class="center">
+                    <!-- TODO: replace with your real contact email -->
+                    <a href="mailto:madisonhackathons@gmail.com?subject=Sponsoring%20Madison%20Hackathons"
+                        class="btn">Become a sponsor</a>
+                </div>
+            </div>
         </section>
     </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <img src="images/logo-white.png" alt="" width="28" height="32">
+                <span>Madison Hackathons</span>
+            </div>
+            <p>
+                <!-- TODO: replace with your real contact email -->
+                Questions? <a href="mailto:hello@madisonhackathons.com">hello@madisonhackathons.com</a>
+            </p>
+            <p class="footer-small">
+                Fiscally sponsored by <a href="https://hackclub.com/fiscal-sponsorship/" target="_blank"
+                    rel="noopener">Hack Club</a> © 2026 Madison Hackathons.
+            </p>
+        </div>
+    </footer>
 </body>
 
 </html>
