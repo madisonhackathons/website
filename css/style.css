@@ -1,0 +1,56 @@
+/* ---------- Design tokens ---------- */
+:root {
+  --color-mint: #b0fba7;
+  --color-seafoam: #89ecd4;
+  --color-aqua: #70e3f4;
+  --gradient-brand: linear-gradient(
+    135deg,
+    var(--color-mint),
+    var(--color-aqua)
+  );
+
+  --color-bg: #0b1f2a;
+  --color-surface: #132a36;
+  --color-text: #e2e8f0;
+  --color-muted: #8fa3b0;
+  --color-on-brand: #0b1f2a;
+
+  --font-body: system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 2rem;
+  --space-xl: 4rem;
+
+  --radius: 0.5rem;
+}
+
+/* ---------- Reset ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ---------- Hero ---------- */
+#hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-xl) var(--space-md);
+  gap: var(--space-md);
+}
