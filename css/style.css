@@ -288,6 +288,10 @@ ol {
   font-size: 1.2rem;
   margin-bottom: var(--space-md);
 }
+.card-icon svg {
+  width: 1.6rem;
+  height: 1.6rem;
+}
 .card h3 {
   font-size: 1.3rem;
   margin-bottom: var(--space-sm);
